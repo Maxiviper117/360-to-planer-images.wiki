@@ -1,4 +1,4 @@
-Using the Compiled GUI Executable
+## Using the Compiled GUI Executable
 
 We provide a compiled GUI executable `panorama_to_plane-gui.exe` for Windows users, attached to the [latest GitHub release](https://github.com/Maxiviper117/360-to-planer-images/releases). This option allows you to use the converter with a graphical user interface without installing Python or any dependencies.
 
